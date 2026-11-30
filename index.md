@@ -13,14 +13,13 @@ title: Home
     </div>
   </div>
 
-  <!--
   <div class="upcoming">
     <div class="upcoming-title">Upcoming Seminars and Conferences</div>
     <ul class="upcoming-list">
-      <li><span class="date">26-07-23</span>Workshop on Search and Platform @ Kyoto U.</li>
+      <li><span class="date">27-02-04</span>Kyoto U. (KIER)</li>
+      <li><span class="date">27-02-07</span>Osaka U. (ISER)</li>
     </ul>
   </div>
-  -->
 
   <div class="section">
     <h2>Working Papers</h2>
