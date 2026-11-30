@@ -65,64 +65,6 @@ title: Home
     </ul>
   </div>
 
-  <!--
-  <div class="section">
-    <h2>Publications</h2>
-    <ul class="paper-list">
-      <li>
-        <div class="paper-title">
-          Estimating Pair-Specific Network Effects in Binary-Action Games: Two-Sided Markets via Restricted Boltzmann Machines
-          <span class="authors">with Romans Pancs</span>
-        </div>
-        <div class="paper-sub">
-          Accepted at <span class="badge"><em>Management Science</em></span> | 
-          <a href="papers/HoshinoPancs260925.pdf">WP Version</a> | 
-          <a href="slides/HoshinoPancs_EconometricSocietyAIML.pdf">Slides</a> | 
-          <a href="https://github.com/tetsuyahoshino137/tetsuyahoshino137.github.io/tree/main/replication/hoshino-pancs">Replication Files</a>
-        </div>
-      </li>
-      <li>
-        <div class="paper-title">
-          <a href="https://www.aeaweb.org/articles?id=10.1257/mic.20240034">Bargaining and Information Acquisition</a>
-          <span class="authors">with Kalyan Chatterjee and Miaomiao Dong</span>
-        </div>
-        <div class="paper-pub">
-          <span class="badge"><em>American Economic Journal: Micro</em></span> (2025) | 
-          <a href="papers/ChatterjeeDongHoshinoAEJ240904.pdf">WP Version</a>
-        </div>
-      </li>
-      <li>
-        <div class="paper-title">
-          <a href="https://onlinelibrary.wiley.com/doi/10.1111/iere.12546">Multi-Agent Persuasion: Leveraging Strategic Uncertainty</a>
-        </div>
-        <div class="paper-pub">
-          <span class="badge"><em>International Economic Review</em></span> (2022) | 
-          <a href="papers/HoshinoIER210901.pdf">WP Version</a>
-        </div>
-      </li>
-      <li>
-        <div class="paper-title">
-          <a href="https://link.springer.com/article/10.1007/s10940-020-09466-6">Third-Party Policing Approaches against Organized Crime</a>
-          <span class="authors">with Takuma Kamada</span>
-        </div>
-        <div class="paper-pub">
-          <span class="badge"><em>Journal of Quantitative Criminology</em></span> (2021) | 
-          <a href="papers/HoshinoKamadaJQC200601.pdf">WP Version</a>
-        </div>
-      </li>
-      <li>
-        <div class="paper-title">
-          <a href="https://www.sciencedirect.com/science/article/abs/pii/S0022053120300995">Repeated Coordination with Private Learning</a>
-          <span class="authors">with Pathikrit Basu, Kalyan Chatterjee, and Omer Tamuz</span></div>
-        <div class="paper-pub">
-          <span class="badge"><em>Journal of Economic Theory</em></span> (2020) | 
-          <a href="papers/BasuChatterjeeHoshinoTamuzJET200731.pdf"> WP Version</a>
-        </div>
-      </li>
-    </ul>
-  </div>
-  -->
-
   <div class="section">
     <h2>Publications</h2>
     <ul class="paper-list">
@@ -132,7 +74,7 @@ title: Home
           <span class="authors">with Romans Pancs</span>
         </div>
         <div class="paper-sub">
-          <span class="badge"><em>Management Science</em></span> (forthcoming) | 
+          <span class="badge"><em>Management Science (forthcoming)</em></span> | 
           <a href="slides/HoshinoPancs_EconometricSocietyAIML.pdf">Slides</a> | 
           <a href="https://github.com/tetsuyahoshino137/tetsuyahoshino137.github.io/tree/main/replication/hoshino-pancs">Code</a>
         </div>
