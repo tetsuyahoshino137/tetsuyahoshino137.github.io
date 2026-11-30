@@ -74,7 +74,9 @@ title: Home
           <span class="authors">with Romans Pancs</span>
         </div>
         <div class="paper-sub">
-          <span class="badge"><em>Management Science (forthcoming)</em></span> | 
+          <span class="badge">
+            <em>Management Science</em> (forthcoming)
+          </span> | 
           <a href="slides/HoshinoPancs_EconometricSocietyAIML.pdf">Slides</a> | 
           <a href="https://github.com/tetsuyahoshino137/tetsuyahoshino137.github.io/tree/main/replication/hoshino-pancs">Code</a>
         </div>
