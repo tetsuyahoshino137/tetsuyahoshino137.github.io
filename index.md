@@ -54,7 +54,7 @@ title: Home
         <div class="paper-sub"><a href="slides/DeoliveiraHoshino_EconometricSociety.pdf">Slides</a></div>
       </li>
       <li>
-        <div class="paper-title nolink">Generic Games Have Elaborations with Nearly Unique Equilibrium Outcomes</div>
+        <div class="paper-title nolink">Generic Finite Games Have Nearby Incomplete-Information Games with Nearly Unique Equilibrium Outcomes</div>
       </li>
       <li>
         <div class="paper-title">
