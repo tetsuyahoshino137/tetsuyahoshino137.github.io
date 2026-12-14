@@ -44,7 +44,7 @@ title: Home
         <div class="paper-title">
           <a href="papers/ChanHoshino2612XX.pdf">Winner Takes All in Competitive Bottlenecks</a> 
           <span class="authors">with Lester T. Chan</span></div>
-        <div class="paper-sub"><a href="slides/ChanHoshino270720_Kyoto.pdf">Slides</a>
+        <div class="paper-sub"><a href="slides/ChanHoshino260720_Kyoto.pdf">Slides</a>
         </div>
       </li> -->
       <li>
