@@ -40,6 +40,13 @@ title: Home
         <div class="paper-sub"><a href="slides/HoshinoUi_BRIC.pdf">Slides</a>
         </div>
       </li>
+      <!-- <li>
+        <div class="paper-title">
+          <a href="papers/ChanHoshino2612XX.pdf">Winner Takes All in Competitive Bottlenecks</a> 
+          <span class="authors">with Lester T. Chan</span></div>
+        <div class="paper-sub"><a href="slides/ChanHoshino270720_Kyoto.pdf">Slides</a>
+        </div>
+      </li> -->
       <li>
         <div class="paper-title">
           <a href="papers/HoshinoKamada261125.pdf">Indirect Enforcement and Transformation of Organized Crime: Evidence from the Yakuza</a> 
