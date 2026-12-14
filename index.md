@@ -69,7 +69,7 @@ title: Home
       <li>
         <div class="paper-title nolink">Generic Finite Games Have Nearby Incomplete-Information Games with Nearly Unique Equilibrium Outcomes</div>
         <div class="paper-sub">
-          &emsp;<a href="https://github.com/tetsuyahoshino137/km-lean">Lean</a> (first version: 2026-09)
+          <a href="https://github.com/tetsuyahoshino137/km-lean">Lean</a> (first version: 2026-09)
         </div>
       </li>
       <li>
