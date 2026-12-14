@@ -38,38 +38,53 @@ title: Home
         <div class="paper-title nolink">
           Rational Inattention and Endogenous Volatility: A Large Deviation Approach
           <span class="authors">with Takashi Ui</span></div>
-        &emsp;&emsp;<div class="paper-sub"><a href="slides/HoshinoUi_BRIC.pdf">Slides</a>
+        <div class="paper-sub">
+          &emsp;
+          <a href="slides/HoshinoUi_BRIC.pdf">Slides</a>
         </div>
       </li>
       <!-- <li>
         <div class="paper-title">
           <a href="papers/ChanHoshino2612XX.pdf">Winner Takes All in Competitive Bottlenecks</a> 
           <span class="authors">with Lester T. Chan</span></div>
-        <div class="paper-sub"><a href="slides/ChanHoshino260720_Kyoto.pdf">Slides</a>
+        <div class="paper-sub">
+          &emsp;
+          <a href="slides/ChanHoshino260720_Kyoto.pdf">Slides</a>
         </div>
       </li> -->
       <li>
         <div class="paper-title">
           <a href="papers/HoshinoKamada261125.pdf">Indirect Enforcement and Transformation of Organized Crime: Evidence from the Yakuza</a> 
           <span class="authors">with Takuma Kamada</span></div>
-        <div class="paper-pub"><span class="badge">R&amp;R at <em>Journal of Comparative Economics</em></span></div>
+        <div class="paper-pub">
+          &emsp;
+          <span class="badge">R&amp;R at <em>Journal of Comparative Economics</em></span>
+        </div>
       </li>
       <li>
         <div class="paper-title nolink">
           Recursive Rational Inattention Is Entropic 
           <span class="authors">with Henrique De Oliveira</span>
         </div>
-        <div class="paper-sub"><a href="slides/DeoliveiraHoshino_EconometricSociety.pdf">Slides</a></div>
+        <div class="paper-sub">
+          &emsp;
+          <a href="slides/DeoliveiraHoshino_EconometricSociety.pdf">Slides</a>
+        </div>
       </li>
       <li>
         <div class="paper-title nolink">Generic Finite Games Have Nearby Incomplete-Information Games with Nearly Unique Equilibrium Outcomes</div>
-        <div class="paper-sub"><a href="https://github.com/tetsuyahoshino137/km-lean">Lean</a> (first version: 2026-09)</div>
+        <div class="paper-sub">
+          &emsp;<a href="https://github.com/tetsuyahoshino137/km-lean">Lean</a> (first version: 2026-09)
+        </div>
       </li>
       <li>
         <div class="paper-title">
           <a href="papers/HoshinoJMP.pdf">Rational Inattention in Games</a>
         </div>
-        <div class="paper-sub">Partially subsumed by joint work with Takashi Ui.</div>
+        <div class="paper-sub">
+          &emsp;
+          Partially subsumed by joint work with Takashi Ui.
+        </div>
       </li>
     </ul>
   </div>
