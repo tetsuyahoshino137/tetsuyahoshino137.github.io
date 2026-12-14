@@ -29,7 +29,6 @@ title: Home
           <a href="papers/GombergHoshino250408.pdf">Elections with Opinion Polls: Information Acquisition and Aggregation</a> 
           <span class="authors">with Andrei Gomberg</span></div>
         <div class="paper-sub">
-          &emsp;
           <a href="slides/GombergHoshino_CETC.pdf">Slides</a> | 
           <a href="https://colab.research.google.com/drive/1Udqhdzlq0Cck9HbkMKYVyT4HPwApEFsW?usp=sharing">Code</a>
         </div>
@@ -39,7 +38,6 @@ title: Home
           Rational Inattention and Endogenous Volatility: A Large Deviation Approach
           <span class="authors">with Takashi Ui</span></div>
         <div class="paper-sub">
-          &emsp;
           <a href="slides/HoshinoUi_BRIC.pdf">Slides</a>
         </div>
       </li>
@@ -48,7 +46,6 @@ title: Home
           <a href="papers/ChanHoshino2612XX.pdf">Winner Takes All in Competitive Bottlenecks</a> 
           <span class="authors">with Lester T. Chan</span></div>
         <div class="paper-sub">
-          &emsp;
           <a href="slides/ChanHoshino260720_Kyoto.pdf">Slides</a>
         </div>
       </li> -->
@@ -57,7 +54,6 @@ title: Home
           <a href="papers/HoshinoKamada261125.pdf">Indirect Enforcement and Transformation of Organized Crime: Evidence from the Yakuza</a> 
           <span class="authors">with Takuma Kamada</span></div>
         <div class="paper-pub">
-          &emsp;
           <span class="badge">R&amp;R at <em>Journal of Comparative Economics</em></span>
         </div>
       </li>
@@ -67,7 +63,6 @@ title: Home
           <span class="authors">with Henrique De Oliveira</span>
         </div>
         <div class="paper-sub">
-          &emsp;
           <a href="slides/DeoliveiraHoshino_EconometricSociety.pdf">Slides</a>
         </div>
       </li>
@@ -82,7 +77,6 @@ title: Home
           <a href="papers/HoshinoJMP.pdf">Rational Inattention in Games</a>
         </div>
         <div class="paper-sub">
-          &emsp;
           Partially subsumed by joint work with Takashi Ui.
         </div>
       </li>
