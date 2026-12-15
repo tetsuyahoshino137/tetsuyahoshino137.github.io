@@ -122,7 +122,7 @@ title: Home
       </li>
       <li>
         <div class="paper-title">
-          <a href="papers/HoshinoKamadaJQC200601.pdf">Third-Party Policing Approaches against Organized Crime</a>
+          <a href="papers/HoshinoKamadaJQC200601.pdf">Third-Party Policing Approaches against Organized Crime: an Evaluation of the Yakuza Exclusion Ordinances</a>
           <span class="authors">with Takuma Kamada</span>
         </div>
         <div class="paper-pub">
