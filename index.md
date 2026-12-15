@@ -16,8 +16,8 @@ title: Home
   <div class="upcoming">
     <div class="upcoming-title">Upcoming Seminars and Conferences</div>
     <ul class="upcoming-list">
-      <li><span class="date">27-02-04</span>Kyoto U. (KIER)</li>
-      <li><span class="date">27-02-07</span>Osaka U. (ISER)</li>
+      <li><span class="date">27-02-04</span>Kyoto University (KIER)</li>
+      <li><span class="date">27-02-07</span>Osaka University (ISER)</li>
     </ul>
   </div>
 
