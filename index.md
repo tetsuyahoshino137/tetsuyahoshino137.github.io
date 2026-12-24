@@ -66,11 +66,11 @@ title: Home
           <a href="slides/DeoliveiraHoshino_EconometricSociety.pdf">Slides</a>
         </div>
       </li>
-      <!-- <li>
+      <li>
         <div class="paper-title">
           <a href="papers/HoshinoUi261224.pdf">A Unique Potential Maximizer Need Not Be Robust</a> 
           <span class="authors">with Takashi Ui</span></div>
-      </li> -->
+      </li>
       <li>
         <div class="paper-title nolink">Generic Finite Games Have Nearby Incomplete-Information Games with Nearly Unique Equilibrium Outcomes</div>
         <div class="paper-sub">
