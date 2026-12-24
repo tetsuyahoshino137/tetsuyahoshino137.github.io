@@ -43,6 +43,11 @@ title: Home
       </li>
       <li>
         <div class="paper-title">
+          <a href="papers/HoshinoUi261224.pdf">A Unique Potential Maximizer Need Not Be Robust</a> 
+          <span class="authors">with Takashi Ui</span></div>
+      </li>
+      <li>
+        <div class="paper-title">
           <a href="papers/ChanHoshino261221.pdf">Winner Takes All in Competitive Bottlenecks</a> 
           <span class="authors">with Lester T. Chan</span></div>
         <div class="paper-sub">
@@ -65,11 +70,6 @@ title: Home
         <div class="paper-sub">
           <a href="slides/DeoliveiraHoshino_EconometricSociety.pdf">Slides</a>
         </div>
-      </li>
-      <li>
-        <div class="paper-title">
-          <a href="papers/HoshinoUi261224.pdf">A Unique Potential Maximizer Need Not Be Robust</a> 
-          <span class="authors">with Takashi Ui</span></div>
       </li>
       <li>
         <div class="paper-title nolink">Generic Finite Games Have Nearby Incomplete-Information Games with Nearly Unique Equilibrium Outcomes</div>
